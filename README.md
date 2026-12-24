@@ -9,6 +9,7 @@ investigations across several domains:
 - Fractal and multi-scale structures in spatial and symbolic data  
 - Computational exploration of prime number distributions and generative models  
 - Large-scale data visualization, graph structures, and pattern extraction  
+- Archaeological LiDAR prospection, benchmark evaluation, and browser-based terrain analysis
 
 The objective is not to assert final theoretical conclusions, but to **develop,
 test, and refine reproducible methods** for exploring structure in
@@ -68,9 +69,72 @@ of conjectures in number theory.
 
 ---
 
+## 4. Archaeological LiDAR Prospection & Research Software
+
+### How Evaluation Choices Alter Apparent Recovery in Archaeological LiDAR Prospection
+
+Morillas Armendáriz, D. (2026). *How Evaluation Choices Alter Apparent
+Recovery in Archaeological LiDAR Prospection*. Preprints.org, version 1.
+[Preprint record](https://www.preprints.org/manuscript/202612.2677).
+
+**Editorial status:** Preprint article, posted 24 December 2026. Version 1
+has not been peer reviewed. Submission ID `preprints-252278`.
+Announced DOI `10.20944/preprints202612.2677.v1`.
+
+The study examines how candidate geometry, raster grid spacing, matching
+rules, and agreement across terrain surfaces affect measured catalogue
+recovery and review workload in archaeological LiDAR case studies in Spain.
+
+**Public replication materials:** The version 1.0.0 archive contains
+aggregate results, figure sources, and a synthetic matching check. Run
+`python verificar-emparejamiento.py` for the synthetic check and
+`python figuras/generar.py` with Matplotlib and Pillow to regenerate the two
+figures from the aggregate CSVs. Empirical reruns require approved access
+to restricted coordinates, georeferenced predictions, and terrain crops.
+[GitHub repository](https://github.com/Morillas7/lidar-evaluation-replication) ·
+[Zenodo v1.0.0 (DOI 10.5281/zenodo.25530444)](https://zenodo.org/records/25530444).
+
+### GeoAutoTrainer-WASM: Local Browser Training and Inference for Archaeological LiDAR
+
+Morillas Armendáriz, D. (2026). *GeoAutoTrainer-WASM: Local Browser
+Training and Inference for Archaeological LiDAR*. Preprints.org, version 1.
+[Preprint record](https://www.preprints.org/manuscript/202612.2632).
+
+**Editorial status:** Preprint technical note, posted 24 December 2026.
+Version 1 has not been peer reviewed. Submission ID `preprints-252359`.
+Announced DOI `10.20944/preprints202612.2632.v1`.
+
+The note describes GeoAutoTrainer-WASM 0.1.0, which trains a segmentation
+model and runs inference locally in the browser on georeferenced terrain.
+It documents a fixed-weight synthetic repeatability check and a separate
+two-scene Gor example with limited catalogue recovery.
+
+**Public software and test materials:** Release 0.1.0 includes the source,
+dependency lockfile, synthetic terrain and labels, browser test runner,
+and recorded test report. The release instructions use `npm ci`,
+`npm run build`, and `node probar-browser.mjs` with Chrome on Windows.
+The synthetic check tests the browser workflow. Rerunning the empirical
+Gor example requires access to the excluded terrain crops, georeferenced
+outputs, and checkpoints.
+[GitHub release v0.1.0](https://github.com/Morillas7/geo-autotrainer-wasm/releases/tag/v0.1.0) ·
+[Zenodo v0.1.0 (DOI 10.5281/zenodo.25548232)](https://zenodo.org/records/25548232).
+
+**Preprint DOI availability (checked 25 December 2026).** The DOI resolver
+returned HTTP 404 for both manuscript identifiers, and Preprints.org lists
+both registrations as in progress. The direct preprint links above are
+available.
+
+**Shared reference dataset:** Both studies cite the public Gor River
+megalithic landscape inventory. The dataset accompanies the 2023 data
+paper by Cabrero González and colleagues.
+[Zenodo dataset v2 (DOI 10.5281/zenodo.10049759)](https://zenodo.org/records/10049759) ·
+[Data paper (DOI 10.5334/joad.117)](https://doi.org/10.5334/joad.117).
+
+---
+
 ## Reproducibility & Data
 
-All results are:
+The public prime-number experiments above are:
 
 - Fully reproducible from the provided Python scripts  
 - Parameterized with explicit experiment conditions  
