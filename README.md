@@ -79,7 +79,7 @@ Recovery in Archaeological LiDAR Prospection*. Preprints.org, version 1.
 
 **Editorial status:** Preprint article, posted 24 December 2026. Version 1
 has not been peer reviewed. Submission ID `preprints-252278`.
-Announced DOI `10.20944/preprints202612.2677.v1`.
+DOI [10.20944/preprints202612.2677.v1](https://doi.org/10.20944/preprints202612.2677.v1).
 
 The study examines how candidate geometry, raster grid spacing, matching
 rules, and agreement across terrain surfaces affect measured catalogue
@@ -102,7 +102,7 @@ Training and Inference for Archaeological LiDAR*. Preprints.org, version 1.
 
 **Editorial status:** Preprint technical note, posted 24 December 2026.
 Version 1 has not been peer reviewed. Submission ID `preprints-252359`.
-Announced DOI `10.20944/preprints202612.2632.v1`.
+DOI [10.20944/preprints202612.2632.v1](https://doi.org/10.20944/preprints202612.2632.v1).
 
 The note describes GeoAutoTrainer-WASM 0.1.0, which trains a segmentation
 model and runs inference locally in the browser on georeferenced terrain.
@@ -119,10 +119,10 @@ outputs, and checkpoints.
 [GitHub release v0.1.0](https://github.com/Morillas7/geo-autotrainer-wasm/releases/tag/v0.1.0) ·
 [Zenodo v0.1.0 (DOI 10.5281/zenodo.25548232)](https://zenodo.org/records/25548232).
 
-**Preprint DOI availability (checked 25 December 2026).** The DOI resolver
-returned HTTP 404 for both manuscript identifiers, and Preprints.org lists
-both registrations as in progress. The direct preprint links above are
-available.
+**Preprint registration.** Preprints.org confirmed registration of both DOIs
+on 28 December 2026. ORCID confirmed their addition to my record on
+29 December 2026. Both DOI links resolve to the corresponding version 1
+records on Preprints.org.
 
 **Shared reference dataset:** Both studies cite the public Gor River
 megalithic landscape inventory. The dataset accompanies the 2023 data
